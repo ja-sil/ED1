@@ -45,4 +45,30 @@ class ListaLigada:
             self.fim = novo
         self.tamanho += 1
 
-    
+    def remover_inicio_SPMO (self):
+        if self.inicio is None:
+            raise IndexError("lista vazia")
+        no = self.inicio
+        dado = no.dado
+        self.inicio = no.prox
+        if self.inicio is None:        # ficou vazia: fim também deve ser None
+            self.fim = None
+        else:
+            self.inicio.ant = None     # novo início não tem anterior
+        no.prox = None                 # desconecta o nó removido
+        self.tamanho -= 1
+        return dado
+
+    def remover_fim_SPMO (self):
+        if self.fim is None:
+            raise IndexError("lista vazia")
+        no = self.fim
+        dado = no.dado
+        self.fim = no.ant
+        if self.fim is None:           # ficou vazia: início também deve ser None
+            self.inicio = None
+        else:
+            self.fim.prox = None       # novo fim não tem próximo
+        no.ant = None
+        self.tamanho -= 1
+        return dado
