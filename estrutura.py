@@ -53,5 +53,29 @@ class Fila:
     def __str__(self):
         return "Fila(frente -> tras) " + str(self.lista)
 
+class Deque:
+    """Fila de duas pontas. Frente = início da lista, trás = fim da lista."""
 
+    def __init__(self):
+        self.lista = ListaLigada()
 
+    def inserir_frente_SPMO (self, dado):
+        self.lista.inserir_inicio_SPMO (dado)
+
+    def inserir_tras_SPMO (self, dado):
+        self.lista.inserir_fim_SPMO (dado)
+
+    def remover_frente_SPMO (self):
+        return self.lista.remover_inicio_SPMO ()
+
+    def remover_tras_SPMO (self):
+        return self.lista.remover_fim_SPMO ()
+
+    def esta_vazia_SPMO (self):
+        return self.lista.esta_vazia_SPMO ()
+
+    def tamanho_SPMO (self):
+        return self.lista.tamanho
+
+    def __str__(self):
+        return "Deque(frente -> tras) " + str(self.lista)
