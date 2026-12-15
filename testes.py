@@ -2,8 +2,8 @@
 from lista import ListaLigada
 from estrutura import Pilha, Fila, Deque
 
-D1, D2, D3, D4 = 'S','P', 'M','O'         
-v1, v2, v3, v4 = D1 + 10, D2 + 10, D3 + 10, D4 + 10
+D1, D2, D3, D4 = "S","P", "M","O"         
+v1, v2, v3, v4 =  ord(D1) + 10, ord(D2) + 10, ord(D3) + 10, ord(D4) + 10
 
 
 def teste_lista():
