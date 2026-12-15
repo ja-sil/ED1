@@ -72,3 +72,49 @@ class ListaLigada:
         no.ant = None
         self.tamanho -= 1
         return dado
+
+    def buscar_SPMO (self, valor):
+        """Retorna o nó que contém o valor ou None se não existir."""
+        atual = self.inicio
+        while atual is not None:
+            if atual.dado == valor:
+                return atual
+            atual = atual.prox
+        return None
+
+    def remover_valor_SPMO (self, valor):
+        """Remove a primeira ocorrência do valor. Retorna True se removeu."""
+        no = self.buscar_SPMO (valor)
+        if no is None:
+            return False
+        if no is self.inicio:
+            self.remover_inicio_SPMO ()
+        elif no is self.fim:
+            self.remover_fim_SPMO ()
+        else:
+            no.ant.prox = no.prox      # religa o anterior ao próximo
+            no.prox.ant = no.ant       # religa o próximo ao anterior
+            no.ant = None
+            no.prox = None
+            self.tamanho -= 1
+        return True
+
+    def liberar_SPMO (self):
+        """Desconecta todos os nós (em Python o coletor de lixo libera a memória)."""
+        atual = self.inicio
+        while atual is not None:
+            prox = atual.prox
+            atual.ant = None
+            atual.prox = None
+            atual = prox
+        self.inicio = None
+        self.fim = None
+        self.tamanho = 0
+
+    def __str__(self):
+        itens = []
+        atual = self.inicio
+        while atual is not None:
+            itens.append(str(atual.dado))
+            atual = atual.prox
+        return "[" + " <-> ".join(itens) + "]"
