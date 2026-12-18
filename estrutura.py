@@ -11,21 +11,21 @@ class Pilha:
     def __init__(self):
         self.lista = ListaLigada()
 
-    def empilhar_SPMO (self, dado):
-        self.lista.inserir_inicio_SPMO (dado)
+    def empilhar_O324 (self, dado):
+        self.lista.inserir_inicio_O324 (dado)
 
-    def desempilhar_SPMO (self):
-        return self.lista.remover_inicio_SPMO ()
+    def desempilhar_O324 (self):
+        return self.lista.remover_inicio_O324 ()
 
-    def topo_SPMO (self):
+    def topo_O324 (self):
         if self.lista.inicio is None:
             raise IndexError("pilha vazia")
         return self.lista.inicio.dado
 
-    def esta_vazia_SPMO (self):
-        return self.lista.esta_vazia_SPMO ()
+    def esta_vazia_O324 (self):
+        return self.lista.esta_vazia_O324 ()
 
-    def tamanho_SPMO (self):
+    def tamanho_O324 (self):
         return self.lista.tamanho
 
     def __str__(self):
@@ -38,16 +38,16 @@ class Fila:
     def __init__(self):
         self.lista = ListaLigada()
 
-    def enfileirar_SPMO (self, dado):
-        self.lista.inserir_fim_SPMO (dado)
+    def enfileirar_O324 (self, dado):
+        self.lista.inserir_fim_O324 (dado)
 
-    def desenfileirar_SPMO (self):
-        return self.lista.remover_inicio_SPMO ()
+    def desenfileirar_O324 (self):
+        return self.lista.remover_inicio_O324 ()
 
-    def esta_vazia_SPMO (self):
-        return self.lista.esta_vazia_SPMO ()
+    def esta_vazia_O324 (self):
+        return self.lista.esta_vazia_O324 ()
 
-    def tamanho_SPMO (self):
+    def tamanho_O324 (self):
         return self.lista.tamanho
 
     def __str__(self):
@@ -59,22 +59,22 @@ class Deque:
     def __init__(self):
         self.lista = ListaLigada()
 
-    def inserir_frente_SPMO (self, dado):
-        self.lista.inserir_inicio_SPMO (dado)
+    def inserir_frente_O324 (self, dado):
+        self.lista.inserir_inicio_O324 (dado)
 
-    def inserir_tras_SPMO (self, dado):
-        self.lista.inserir_fim_SPMO (dado)
+    def inserir_tras_O324 (self, dado):
+        self.lista.inserir_fim_O324 (dado)
 
-    def remover_frente_SPMO (self):
-        return self.lista.remover_inicio_SPMO ()
+    def remover_frente_O324 (self):
+        return self.lista.remover_inicio_O324 ()
 
-    def remover_tras_SPMO (self):
-        return self.lista.remover_fim_SPMO ()
+    def remover_tras_O324 (self):
+        return self.lista.remover_fim_O324 ()
 
-    def esta_vazia_SPMO (self):
-        return self.lista.esta_vazia_SPMO ()
+    def esta_vazia_O324 (self):
+        return self.lista.esta_vazia_O324 ()
 
-    def tamanho_SPMO (self):
+    def tamanho_O324 (self):
         return self.lista.tamanho
 
     def __str__(self):
