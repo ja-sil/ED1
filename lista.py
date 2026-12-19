@@ -20,10 +20,10 @@ class ListaLigada:
         self.fim = None      # último nó
         self.tamanho = 0     # quantidade de elementos armazenados
 
-    def esta_vazia_O324 (self):
+    def esta_vazia_0324 (self):
         return self.tamanho == 0
 
-    def inserir_inicio_O324 (self, dado):
+    def inserir_inicio_0324 (self, dado):
         novo = No(dado)
         if self.inicio is None:        # lista vazia: novo nó é início e fim
             self.inicio = novo
@@ -34,7 +34,7 @@ class ListaLigada:
             self.inicio = novo
         self.tamanho += 1
 
-    def inserir_fim_O324 (self, dado):
+    def inserir_fim_0324 (self, dado):
         novo = No(dado)
         if self.fim is None:           # lista vazia
             self.inicio = novo
@@ -45,7 +45,7 @@ class ListaLigada:
             self.fim = novo
         self.tamanho += 1
 
-    def remover_inicio_O324 (self):
+    def remover_inicio_0324 (self):
         if self.inicio is None:
             raise IndexError("lista vazia")
         no = self.inicio
@@ -59,7 +59,7 @@ class ListaLigada:
         self.tamanho -= 1
         return dado
 
-    def remover_fim_O324 (self):
+    def remover_fim_0324 (self):
         if self.fim is None:
             raise IndexError("lista vazia")
         no = self.fim
@@ -73,7 +73,7 @@ class ListaLigada:
         self.tamanho -= 1
         return dado
 
-    def buscar_O324 (self, valor):
+    def buscar_0324 (self, valor):
         """Retorna o nó que contém o valor ou None se não existir."""
         atual = self.inicio
         while atual is not None:
@@ -82,15 +82,15 @@ class ListaLigada:
             atual = atual.prox
         return None
 
-    def remover_valor_O324 (self, valor):
+    def remover_valor_0324 (self, valor):
         """Remove a primeira ocorrência do valor. Retorna True se removeu."""
-        no = self.buscar_O324 (valor)
+        no = self.buscar_0324 (valor)
         if no is None:
             return False
         if no is self.inicio:
-            self.remover_inicio_O324 ()
+            self.remover_inicio_0324 ()
         elif no is self.fim:
-            self.remover_fim_O324 ()
+            self.remover_fim_0324 ()
         else:
             no.ant.prox = no.prox      # religa o anterior ao próximo
             no.prox.ant = no.ant       # religa o próximo ao anterior
@@ -99,7 +99,7 @@ class ListaLigada:
             self.tamanho -= 1
         return True
 
-    def liberar_O324 (self):
+    def liberar_0324 (self):
         """Desconecta todos os nós (em Python o coletor de lixo libera a memória)."""
         atual = self.inicio
         while atual is not None:
