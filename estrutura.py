@@ -2,7 +2,7 @@
 Marco 2 - Pilha, Fila e Deque, todos por composição sobre a ListaLigada.
 Nenhuma delas manipula nós diretamente: só chamam métodos da lista.
 """
-from lista import ListaLigada
+from lista_ligada import ListaLigada
 
 
 class Pilha:

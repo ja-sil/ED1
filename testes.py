@@ -1,5 +1,5 @@
 
-from lista import ListaLigada
+from lista_ligada import ListaLigada
 from estrutura import Pilha, Fila, Deque
 
 D1, D2, D3, D4 = "0","3", "2","4"         
